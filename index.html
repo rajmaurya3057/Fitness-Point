@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fitness Point — Bhandup West's premier gym offering professional coaching, personalized training plans, modern equipment, and a supportive fitness community. Book your free consultation today." />
+  <meta name="keywords" content="gym Bhandup West, fitness center Mumbai, personal training, weight loss gym, strength training Mumbai, Fitness Point" />
+  <meta property="og:title" content="Fitness Point | Professional Coaching. Real Results. Strong Community." />
+  <meta property="og:description" content="Mumbai's community-focused gym in Bhandup West with certified trainers, modern equipment, and personalized guidance." />
+  <meta property="og:type" content="website" />
+  <title>Fitness Point | Professional Coaching. Real Results. Strong Community.</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     FLOATING ELEMENTS
+     ═══════════════════════════════════════ -->
+<a href="https://wa.me/919702212925?text=Hi%2C%20I%20am%20interested%20in%20joining%20Fitness%20Point.%20Please%20share%20details." target="_blank" rel="noopener" class="float-whatsapp" aria-label="WhatsApp us" title="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+<a href="tel:+919702212925" class="float-call" aria-label="Call us" title="Call Fitness Point">
+  <i class="fa-solid fa-phone"></i>
+</a>
+
+<!-- Mobile sticky CTA -->
+<div class="mobile-sticky-cta">
+  <a href="tel:+919702212925" class="btn btn-outline" id="mob-call-btn">
+    <i class="fa-solid fa-phone"></i> Call Now
+  </a>
+  <a href="#membership" class="btn btn-primary" id="mob-book-btn">
+    Book Free Consultation
+  </a>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery image" />
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">✓ Message sent! We'll call you shortly.</div>
+
+<!-- Drawer overlay -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+
+<!-- ═══════════════════════════════════════
+     HEADER
+     ═══════════════════════════════════════ -->
+<header id="header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <a href="#hero" class="header-logo" aria-label="Fitness Point — Home">
+        <img src="Logo/fitness-point-logo-transparent.png" alt="Fitness Point Logo" />
+      </a>
+
+      <nav class="header-nav" role="navigation" aria-label="Main navigation">
+        <a href="#hero" id="nav-home">Home</a>
+        <a href="#about" id="nav-about">About</a>
+        <a href="#programs" id="nav-programs">Programs</a>
+        <a href="#facilities" id="nav-facilities">Facilities</a>
+        <a href="#events" id="nav-events">Events</a>
+        <a href="#testimonials" id="nav-reviews">Reviews</a>
+        <a href="#contact" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#membership" class="btn btn-primary" id="header-cta-btn">
+          Book Free Consultation
+        </a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Drawer -->
+<nav class="mobile-drawer" id="mobileDrawer" role="navigation" aria-label="Mobile navigation">
+  <a href="#hero" class="drawer-link">Home</a>
+  <a href="#about" class="drawer-link">About</a>
+  <a href="#programs" class="drawer-link">Programs</a>
+  <a href="#facilities" class="drawer-link">Facilities</a>
+  <a href="#events" class="drawer-link">Events</a>
+  <a href="#testimonials" class="drawer-link">Reviews</a>
+  <a href="#contact" class="drawer-link">Contact</a>
+  <a href="#membership" class="btn btn-primary drawer-link">Book Free Consultation</a>
+</nav>
+
+<!-- ═══════════════════════════════════════
+     HERO
+     ═══════════════════════════════════════ -->
+<section id="hero" aria-labelledby="hero-heading">
+  <div class="container">
+    <!-- Left -->
+    <div class="hero-left">
+      <div class="hero-badge reveal">
+        <span class="star">★★★★★</span>
+        <span>Rated 4.9 by 240+ Members</span>
+      </div>
+      <h1 class="hero-headline reveal reveal-delay-1" id="hero-heading">
+        Train <em>Smarter.</em><br>Get Stronger.<br>Stay Consistent.
+      </h1>
+      <p class="hero-sub reveal reveal-delay-2">
+        Professional coaching, modern equipment, and a supportive fitness community helping Bhandup achieve real results every day.
+      </p>
+      <div class="hero-cta-group reveal reveal-delay-3">
+        <a href="#membership" class="btn btn-primary" id="hero-book-btn">
+          <i class="fa-solid fa-calendar-check"></i> Book Free Consultation
+        </a>
+        <a href="#programs" class="btn btn-outline" id="hero-programs-btn">
+          Explore Programs <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="hero-trust reveal reveal-delay-4">
+        <div class="hero-trust-item">
+          <div class="check"><i class="fa-solid fa-check"></i></div>
+          <span>Certified Trainers</span>
+        </div>
+        <div class="hero-trust-item">
+          <div class="check"><i class="fa-solid fa-check"></i></div>
+          <span>Personalized Workout Plans</span>
+        </div>
+        <div class="hero-trust-item">
+          <div class="check"><i class="fa-solid fa-check"></i></div>
+          <span>Modern Equipment</span>
+        </div>
+        <div class="hero-trust-item">
+          <div class="check"><i class="fa-solid fa-check"></i></div>
+          <span>Open Till Midnight</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="hero-right reveal-right">
+      <img
+        class="hero-img-main"
+        src="Gym-Interior/Gym-Interior1.jpeg"
+        alt="Fitness Point gym — professional training environment"
+        loading="eager"
+      />
+      <img
+        class="hero-img-secondary"
+        src="Gym-Interior/Gym-Interior5.jpeg"
+        alt="Members training at Fitness Point"
+        loading="lazy"
+      />
+
+      <!-- Floating Trust Cards -->
+      <div class="hero-float-card hero-fc-1">
+        <div class="fc-icon">
+          <i class="fa-solid fa-users"></i>
+        </div>
+        <div>
+          <div class="fc-val">240+</div>
+          <div class="fc-label">Happy Members</div>
+        </div>
+      </div>
+
+      <div class="hero-float-card hero-fc-2">
+        <div class="fc-icon red">
+          <i class="fa-solid fa-certificate"></i>
+        </div>
+        <div>
+          <div class="fc-val">Certified</div>
+          <div class="fc-label">Professional Coaches</div>
+        </div>
+      </div>
+
+      <div class="hero-float-card hero-fc-3">
+        <div class="fc-icon">
+          <i class="fa-solid fa-trophy"></i>
+        </div>
+        <div>
+          <div class="fc-val">4.9 ★</div>
+          <div class="fc-label">Google Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     ABOUT
+     ═══════════════════════════════════════ -->
+<section id="about" aria-labelledby="about-heading">
+  <div class="container">
+    <div class="about-grid">
+      <!-- Text -->
+      <div class="about-text reveal-left">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title" id="about-heading">More Than<br>Just A Gym</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Fitness Point combines expert coaching, modern training facilities, and a motivating community to create an environment where every member receives the support they need to achieve their fitness goals.
+        </p>
+        <p style="margin-top: 16px; font-size: 0.95rem; line-height: 1.75; color: var(--text);">
+          Whether you're beginning your fitness journey or preparing for athletic performance, our team focuses on personalized guidance and long-term results — not just short-term numbers.
+        </p>
+        <div class="about-highlights">
+          <div class="about-highlight">
+            <div class="hl-dot"></div>
+            <div class="hl-text">
+              <strong>Located in the Heart of Bhandup West</strong>
+              <span>Shop No. 9, J.M. Niwas, Jangal Mangal Road — easily accessible for the whole community.</span>
+            </div>
+          </div>
+          <div class="about-highlight">
+            <div class="hl-dot"></div>
+            <div class="hl-text">
+              <strong>Community-First Philosophy</strong>
+              <span>We go beyond workouts — cricket matches, garba nights, deadlift competitions, and more.</span>
+            </div>
+          </div>
+          <div class="about-highlight">
+            <div class="hl-dot"></div>
+            <div class="hl-text">
+              <strong>Open 18 Hours a Day</strong>
+              <span>Monday–Saturday 6:00 AM – 12:00 AM. Sunday 10:00 AM – 2:00 PM.</span>
+            </div>
+          </div>
+        </div>
+        <div class="google-badge">
+          <div>
+            <div class="g-stars">★★★★★</div>
+          </div>
+          <p><strong>4.9</strong> Google Rating <span>· 240+ Reviews</span></p>
+        </div>
+      </div>
+
+      <!-- Collage -->
+      <div class="about-collage reveal-right">
+        <img src="Gym-Interior/Gym-Interior2.jpeg" alt="Gym training floor" loading="lazy" />
+        <img src="Gym-Interior/Gym-Interior3.jpeg" alt="Equipment area" loading="lazy" />
+        <img src="Gym-Interior/Gym-Interior4.jpeg" alt="Members working out" loading="lazy" class="span2" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PROGRAMS
+     ═══════════════════════════════════════ -->
+<section id="programs" aria-labelledby="programs-heading">
+  <div class="container">
+    <div class="programs-header reveal">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title" id="programs-heading">Programs Designed<br>Around Your Goals</h2>
+      <p class="section-subtitle">From beginners to athletes — every training path at Fitness Point is built around you.</p>
+    </div>
+    <div class="programs-grid">
+
+      <div class="prog-card reveal reveal-delay-1">
+        <div class="prog-icon pi-navy">
+          <i class="fa-solid fa-dumbbell"></i>
+        </div>
+        <div class="prog-title">Strength Training</div>
+        <p class="prog-desc">Build muscle, improve functional strength, and increase athletic performance under professional guidance and structured progressive overload programs.</p>
+      </div>
+
+      <div class="prog-card reveal reveal-delay-2">
+        <div class="prog-icon pi-red">
+          <i class="fa-solid fa-fire-flame-curved"></i>
+        </div>
+        <div class="prog-title">Weight Loss &amp; Fat Reduction</div>
+        <p class="prog-desc">Structured workout and nutrition guidance designed for sustainable body transformation — not crash results, but lasting change.</p>
+      </div>
+
+      <div class="prog-card reveal reveal-delay-3">
+        <div class="prog-icon pi-teal">
+          <i class="fa-solid fa-user-check"></i>
+        </div>
+        <div class="prog-title">Personal Training</div>
+        <p class="prog-desc">One-on-one coaching with customized training support, real-time form correction, and direct accountability from a dedicated trainer.</p>
+      </div>
+
+      <div class="prog-card reveal reveal-delay-1">
+        <div class="prog-icon pi-sky">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <div class="prog-title">Cardio Training</div>
+        <p class="prog-desc">Structured endurance and stamina programs to improve cardiovascular health, increase energy levels, and boost overall fitness capacity.</p>
+      </div>
+
+      <div class="prog-card reveal reveal-delay-2">
+        <div class="prog-icon pi-purple">
+          <i class="fa-solid fa-spa"></i>
+        </div>
+        <div class="prog-title">Yoga Sessions</div>
+        <p class="prog-desc">Flexibility, mobility, mindfulness, and active recovery sessions that complement your strength training and improve overall well-being.</p>
+      </div>
+
+      <div class="prog-card reveal reveal-delay-3">
+        <div class="prog-icon pi-orange">
+          <i class="fa-solid fa-bolt-lightning"></i>
+        </div>
+        <div class="prog-title">Sports Performance</div>
+        <p class="prog-desc">Athletic conditioning and sport-specific fitness programs tailored for cricketers, football players, and competitive athletes of all levels.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     WHY CHOOSE US
+     ═══════════════════════════════════════ -->
+<section id="why" aria-labelledby="why-heading">
+  <div class="container">
+    <div class="why-grid">
+      <!-- Left: Heading + Stats -->
+      <div class="why-left reveal-left">
+        <span class="section-label">Why Fitness Point</span>
+        <h2 class="section-title" id="why-heading">Why Fitness Point<br>Stands Out</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          More than a gym — a complete ecosystem of professional coaching, community, and accountability that drives real, lasting transformation.
+        </p>
+        <div class="why-stat-block">
+          <div class="why-stat">
+            <div class="stat-num" data-target="240" data-suffix="+">0</div>
+            <div class="stat-label">Happy Members</div>
+          </div>
+          <div class="why-stat">
+            <div class="stat-num" data-target="4" data-suffix=".9★">4</div>
+            <div class="stat-label">Google Rating</div>
+          </div>
+          <div class="why-stat">
+            <div class="stat-num" data-target="18" data-suffix=" hrs">0</div>
+            <div class="stat-label">Open Daily</div>
+          </div>
+          <div class="why-stat">
+            <div class="stat-num" data-target="5" data-suffix="+">0</div>
+            <div class="stat-label">Programs Offered</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Feature List -->
+      <div class="why-features reveal-right">
+        <div class="why-feature">
+          <div class="wf-icon"><i class="fa-solid fa-medal"></i></div>
+          <div class="wf-content">
+            <strong>Certified Trainers</strong>
+            <p>Experienced, certified fitness professionals dedicated to your personal progress and long-term health.</p>
+          </div>
+        </div>
+        <div class="why-feature">
+          <div class="wf-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+          <div class="wf-content">
+            <strong>Personalized Guidance</strong>
+            <p>Workout plans tailored to your body, goals, and schedule — no generic programs here.</p>
+          </div>
+        </div>
+        <div class="why-feature">
+          <div class="wf-icon"><i class="fa-solid fa-dumbbell"></i></div>
+          <div class="wf-content">
+            <strong>Modern Equipment</strong>
+            <p>High-quality strength machines, free weights, and cardio equipment — all well-maintained.</p>
+          </div>
+        </div>
+        <div class="why-feature">
+          <div class="wf-icon"><i class="fa-solid fa-broom"></i></div>
+          <div class="wf-content">
+            <strong>Clean & Maintained Facility</strong>
+            <p>Organized, hygienic, and comfortable environment — because your workout environment matters.</p>
+          </div>
+        </div>
+        <div class="why-feature">
+          <div class="wf-icon"><i class="fa-solid fa-people-group"></i></div>
+          <div class="wf-content">
+            <strong>Supportive Community</strong>
+            <p>Positive energy, accountability, and camaraderie from members and trainers who genuinely care.</p>
+          </div>
+        </div>
+        <div class="why-feature">
+          <div class="wf-icon"><i class="fa-solid fa-clock"></i></div>
+          <div class="wf-content">
+            <strong>Flexible Timings</strong>
+            <p>Open from 6:00 AM to midnight on weekdays — train before work, after work, or anytime.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FACILITIES
+     ═══════════════════════════════════════ -->
+<section id="facilities" aria-labelledby="facilities-heading">
+  <div class="container">
+    <div class="facilities-header reveal">
+      <span class="section-label">Our Space</span>
+      <h2 class="section-title" id="facilities-heading">Everything You Need<br>Under One Roof</h2>
+      <p class="section-subtitle" style="margin: 16px auto 0;">A premium training environment built for performance, comfort, and focus.</p>
+      <div class="facility-tags">
+        <span class="facility-tag">Strength Training Zone</span>
+        <span class="facility-tag">Free Weight Area</span>
+        <span class="facility-tag">Cardio Section</span>
+        <span class="facility-tag">Locker Facilities</span>
+        <span class="facility-tag">Shower Facilities</span>
+        <span class="facility-tag">Changing Rooms</span>
+        <span class="facility-tag">Functional Training Space</span>
+        <span class="facility-tag">Large Mirror Area</span>
+      </div>
+    </div>
+
+    <div class="gallery-masonry reveal">
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior1.jpeg">
+        <img src="Gym-Interior/Gym-Interior1.jpeg" alt="Strength Training Zone" loading="lazy" />
+        <div class="gallery-overlay"><span>Strength Training Zone</span></div>
+      </div>
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior2.jpeg">
+        <img src="Gym-Interior/Gym-Interior2.jpeg" alt="Free Weight Area" loading="lazy" />
+        <div class="gallery-overlay"><span>Free Weight Area</span></div>
+      </div>
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior3.jpeg">
+        <img src="Gym-Interior/Gym-Interior3.jpeg" alt="Cardio Section" loading="lazy" />
+        <div class="gallery-overlay"><span>Cardio Section</span></div>
+      </div>
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior4.jpeg">
+        <img src="Gym-Interior/Gym-Interior4.jpeg" alt="Mirror Training Area" loading="lazy" />
+        <div class="gallery-overlay"><span>Mirror Training Area</span></div>
+      </div>
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior5.jpeg">
+        <img src="Gym-Interior/Gym-Interior5.jpeg" alt="Functional Training Space" loading="lazy" />
+        <div class="gallery-overlay"><span>Functional Training Space</span></div>
+      </div>
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior6.jpeg">
+        <img src="Gym-Interior/Gym-Interior6.jpeg" alt="Equipment Area" loading="lazy" />
+        <div class="gallery-overlay"><span>Equipment Area</span></div>
+      </div>
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior7.jpeg">
+        <img src="Gym-Interior/Gym-Interior7.jpeg" alt="Locker &amp; Shower Facilities" loading="lazy" />
+        <div class="gallery-overlay"><span>Locker &amp; Shower Facilities</span></div>
+      </div>
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior8.jpeg">
+        <img src="Gym-Interior/Gym-Interior8.jpeg" alt="Changing Rooms" loading="lazy" />
+        <div class="gallery-overlay"><span>Changing Rooms</span></div>
+      </div>
+      <div class="gallery-item" data-img="Gym-Interior/Gym-Interior9.jpeg">
+        <img src="Gym-Interior/Gym-Interior9.jpeg" alt="Training Floor" loading="lazy" />
+        <div class="gallery-overlay"><span>Main Training Floor</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     EVENTS & COMMUNITY
+     ═══════════════════════════════════════ -->
+<section id="events" aria-labelledby="events-heading">
+  <div class="container">
+    <div class="events-header">
+      <span class="section-label reveal">Community &amp; Events</span>
+      <h2 class="section-title reveal" id="events-heading">Fitness Beyond<br>Workouts</h2>
+      <div class="section-divider reveal"></div>
+      <p class="section-subtitle reveal">At Fitness Point, we celebrate community. From intense competitions to vibrant cultural events — we build bonds that go beyond the gym floor.</p>
+    </div>
+
+    <div class="events-list">
+
+      <!-- Deadlift Competition -->
+      <div class="event-story reveal">
+        <div class="event-gallery-col">
+          <img src="Events/Deadlift-Competition/Deadlift1.jpeg" alt="Deadlift competition at Fitness Point" loading="lazy" />
+          <img src="Events/Deadlift-Competition/Deadlift2.jpeg" alt="Members competing in deadlift event" loading="lazy" />
+          <img src="Events/Deadlift-Competition/Deadlift3.jpeg" alt="Deadlift competition crowd" loading="lazy" />
+        </div>
+        <div class="event-info">
+          <span class="event-category">Annual Competition</span>
+          <h3 class="event-title">Deadlift<br>Championships</h3>
+          <p class="event-desc">Our annual deadlift competition brings out the best in every member — from first-timers lifting personal bests to seasoned athletes breaking records. It's a day of pure grit, community support, and celebrating strength in all its forms.</p>
+          <div class="event-meta">
+            <div class="event-meta-item"><i class="fa-solid fa-users"></i> Open to All Members</div>
+            <div class="event-meta-item"><i class="fa-solid fa-trophy"></i> Awards & Recognition</div>
+            <div class="event-meta-item"><i class="fa-solid fa-calendar"></i> Annual Event</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cricket Match -->
+      <div class="event-story reverse reveal">
+        <div class="event-gallery-col">
+          <img src="Events/Cricket-Match/Cricket1.jpeg" alt="Fitness Point Cricket League 2024 winners" loading="lazy" />
+          <img src="Events/Cricket-Match/Cricket5.jpeg" alt="Cricket Premier League 2025 winners" loading="lazy" />
+          <img src="Events/Cricket-Match/Cricket3.jpeg" alt="Members playing cricket at the turf" loading="lazy" />
+        </div>
+        <div class="event-info">
+          <span class="event-category">Sports &amp; Recreation</span>
+          <h3 class="event-title">Cricket<br>Tournaments</h3>
+          <p class="event-desc">Because community doesn't stop at the gym door. Our cricket matches bring members together for fun, friendly competition, and the kind of team spirit that makes Fitness Point feel like family. A full day of sport, laughs, and incredible energy.</p>
+          <div class="event-meta">
+            <div class="event-meta-item"><i class="fa-solid fa-users"></i> Team Event</div>
+            <div class="event-meta-item"><i class="fa-solid fa-medal"></i> Friendly Competition</div>
+            <div class="event-meta-item"><i class="fa-solid fa-heart"></i> Community Building</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Garba Event -->
+      <div class="event-story reveal">
+        <div class="event-gallery-col garba-gallery">
+          <img src="Events/Garba-Event/Garba4.jpeg" alt="Navratri Garba celebration at Fitness Point" loading="lazy" />
+          <img src="Events/Garba-Event/Garba6.jpeg" alt="Garba night winner celebration" loading="lazy" />
+          <img src="Events/Garba-Event/Garba5.jpeg" alt="Members celebrating Garba night" loading="lazy" />
+          <img src="Events/Garba-Event/Garba2.jpeg" alt="Fitness Point Navratri Garba event" loading="lazy" />
+        </div>
+        <div class="event-info">
+          <span class="event-category">Cultural Celebration</span>
+          <h3 class="event-title">Navratri<br>Garba Night</h3>
+          <p class="event-desc">Every Navratri, Fitness Point transforms into a celebration of culture, colour, and community. Our Garba nights bring members and their families together to honour tradition, build bonds, and celebrate the spirit of togetherness that defines us as a family.</p>
+          <div class="event-meta">
+            <div class="event-meta-item"><i class="fa-solid fa-star"></i> Cultural Festival</div>
+            <div class="event-meta-item"><i class="fa-solid fa-people-group"></i> Members &amp; Families</div>
+            <div class="event-meta-item"><i class="fa-solid fa-music"></i> Annual Celebration</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     STATS STRIP
+     ═══════════════════════════════════════ -->
+<section id="stats" aria-labelledby="stats-heading">
+  <div class="container">
+    <div class="stats-inner">
+      <div class="stats-left reveal-left">
+        <span class="section-label">Our Numbers</span>
+        <h2 class="section-title" id="stats-heading">Results Built Through Consistency</h2>
+        <p class="section-subtitle">Every number here represents a real person, a real transformation, and a real commitment — from both our team and our members.</p>
+        <div style="margin-top: 32px;">
+          <a href="#membership" class="btn btn-primary" id="stats-cta-btn">
+            Start Your Journey <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      <div class="stats-grid reveal-right">
+        <div class="stat-box">
+          <div class="big-num"><span class="counter" data-target="240">0</span><span>+</span></div>
+          <div class="big-label">Happy Members</div>
+        </div>
+        <div class="stat-box">
+          <div class="big-num"><span>4.9</span><span style="color:var(--red);">★</span></div>
+          <div class="big-label">Google Rating</div>
+        </div>
+        <div class="stat-box">
+          <div class="big-num"><span class="counter" data-target="18">0</span><span> Hrs</span></div>
+          <div class="big-label">Open Daily</div>
+        </div>
+        <div class="stat-box">
+          <div class="big-num"><span class="counter" data-target="6">0</span><span>+</span></div>
+          <div class="big-label">Training Programs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TESTIMONIALS
+     ═══════════════════════════════════════ -->
+<section id="testimonials" aria-labelledby="testimonials-heading">
+  <div class="container">
+    <div class="testimonials-header reveal">
+      <span class="section-label">Member Stories</span>
+      <h2 class="section-title" id="testimonials-heading">What Our Members Say</h2>
+      <p class="section-subtitle" style="margin: 16px auto 0;">Real words from real members who made Fitness Point their home.</p>
+    </div>
+
+    <div class="testi-carousel reveal">
+      <div class="testi-track" id="testiTrack">
+
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span>
+          </div>
+          <p class="testi-quote">The trainers at Fitness Point are incredibly dedicated. They know every member by name and push you at exactly the right level. I've lost 12 kgs in 5 months and never felt better. This gym genuinely changed my life.</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="Testimonials/Testinomial1.jpeg" alt="Member testimonial" loading="lazy" />
+            <div class="testi-author-info">
+              <strong>Rahul Sharma</strong>
+              <span>Member since 2022 · Weight Loss</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span>
+          </div>
+          <p class="testi-quote">Best gym in Bhandup, no question. The equipment is modern, the environment is clean, and the community is unlike anything I've experienced. The trainers genuinely care about your progress — not just collecting fees.</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="Testimonials/Testinomial2.jpeg" alt="Member testimonial" loading="lazy" />
+            <div class="testi-author-info">
+              <strong>Priya Mehta</strong>
+              <span>Member since 2023 · Strength Training</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span>
+          </div>
+          <p class="testi-quote">I was nervous starting my fitness journey, but the Fitness Point team made me feel so welcome from day one. The personal attention is phenomenal. I've built genuine friendships here — it's a true community.</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="Testimonials/Testinomial3.jpeg" alt="Member testimonial" loading="lazy" />
+            <div class="testi-author-info">
+              <strong>Amit Patil</strong>
+              <span>Member since 2023 · Personal Training</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span><span class="testi-star">★</span>
+          </div>
+          <p class="testi-quote">The midnight closing time is a game-changer for working professionals. I can train after late shifts without compromise. The gym is always clean, trainers are always available, and the atmosphere is always motivating.</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="Testimonials/Testinomial4.jpeg" alt="Member testimonial" loading="lazy" />
+            <div class="testi-author-info">
+              <strong>Sneha Joshi</strong>
+              <span>Member since 2024 · Cardio & Yoga</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="testi-dots" id="testiDots" role="tablist" aria-label="Testimonial navigation"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     MEMBERSHIP CTA
+     ═══════════════════════════════════════ -->
+<section id="membership" aria-labelledby="membership-heading">
+  <div class="container">
+    <div class="membership-inner">
+      <div class="membership-left reveal-left">
+        <span class="section-label">Get Started</span>
+        <h2 class="section-title" id="membership-heading">Start Your Fitness Journey Today</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Get a personalized consultation, gym tour, and expert guidance to choose the right training plan for your goals — completely free, no commitment.
+        </p>
+        <div class="membership-cta-group">
+          <a href="tel:+919702212925" class="btn btn-primary" id="membership-call-btn">
+            <i class="fa-solid fa-phone"></i> Call Now
+          </a>
+          <a href="https://wa.me/919702212925?text=Hi%2C%20I%20want%20to%20book%20a%20free%20consultation%20at%20Fitness%20Point." target="_blank" rel="noopener" class="btn btn-outline-white" id="membership-wa-btn">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+          </a>
+        </div>
+      </div>
+
+      <div class="booking-form reveal-right">
+        <h3>Book Your Free Consultation</h3>
+        <form id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name</label>
+              <input type="text" id="fname" name="name" placeholder="Your name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="fphone">Phone Number</label>
+              <input type="tel" id="fphone" name="phone" placeholder="+91 XXXXX XXXXX" required autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fgoal">Fitness Goal</label>
+            <select id="fgoal" name="goal" required>
+              <option value="" disabled selected>Select your primary goal</option>
+              <option value="weight-loss">Weight Loss &amp; Fat Reduction</option>
+              <option value="muscle-gain">Muscle Gain &amp; Strength</option>
+              <option value="personal-training">Personal Training</option>
+              <option value="cardio">Cardio &amp; Endurance</option>
+              <option value="yoga">Yoga &amp; Flexibility</option>
+              <option value="sports">Sports Performance</option>
+              <option value="general">General Fitness</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ftime">Preferred Training Time</label>
+            <select id="ftime" name="time" required>
+              <option value="" disabled selected>When do you prefer to train?</option>
+              <option value="early-morning">Early Morning (6–9 AM)</option>
+              <option value="morning">Morning (9 AM–12 PM)</option>
+              <option value="afternoon">Afternoon (12–4 PM)</option>
+              <option value="evening">Evening (4–8 PM)</option>
+              <option value="night">Night (8 PM–12 AM)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" id="form-submit-btn">
+            Get Started <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CONTACT
+     ═══════════════════════════════════════ -->
+<section id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="contact-header reveal">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-title" id="contact-heading">Visit Fitness Point</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle">Come in, take a tour, and meet the team. We'd love to show you what Fitness Point is all about.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info-block reveal-left">
+
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="contact-card-info">
+            <strong>Our Address</strong>
+            <p>Shop No. 9, Behind Shivsena, J.M. Niwas,<br>Jangal Mangal Road, Near Post Office,<br>Bhandup West, Mumbai – 400078</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="contact-card-info">
+            <strong>Phone</strong>
+            <a href="tel:+919702212925">+91 97022 12925</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon"><i class="fa-solid fa-clock"></i></div>
+          <div class="contact-card-info">
+            <strong>Opening Hours</strong>
+            <p><strong style="color:var(--heading)">Monday – Saturday:</strong> 6:00 AM – 12:00 AM</p>
+            <p><strong style="color:var(--heading)">Sunday:</strong> 10:00 AM – 2:00 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon" style="background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);"><i class="fa-brands fa-instagram"></i></div>
+          <div class="contact-card-info">
+            <strong>Follow Us on Instagram</strong>
+            <a href="https://www.instagram.com/fitnesspoint_gym_/" target="_blank" rel="noopener" class="insta-link">
+              @fitnesspoint_gym_ <i class="fa-solid fa-arrow-right" style="font-size:0.75rem;"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="map-container reveal-right">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.0202925820296!2d72.92947727596905!3d19.150589181744715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b9bfd62d4fd5%3A0x57ec92147ba43ffd!2sFitness%20Point!5e0!3m2!1sen!2sin!4v1718745600000!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Fitness Point location map — Bhandup West, Mumbai"
+          aria-label="Google Maps showing Fitness Point location">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="Logo/fitness-point-logo-transparent.png" alt="Fitness Point" />
+        <p>Professional coaching, modern equipment, and a motivating community helping Bhandup West achieve real fitness results every day.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/fitnesspoint_gym_/" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/919702212925" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="tel:+919702212925" aria-label="Call us">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#events">Community Events</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#membership">Book Consultation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919702212925">+91 97022 12925</a></li>
+          <li><a href="#">Bhandup West, Mumbai 400078</a></li>
+          <li><a href="https://www.instagram.com/fitnesspoint_gym_/" target="_blank" rel="noopener">@fitnesspoint_gym_</a></li>
+        </ul>
+        <h4 style="margin-top: 24px;">Hours</h4>
+        <ul>
+          <li><a href="#">Mon–Sat: 6 AM – 12 AM</a></li>
+          <li><a href="#">Sunday: 10 AM – 2 PM</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness Point. All rights reserved. Made with <span>♥</span> in Bhandup West, Mumbai.</p>
+      <p style="font-size:0.78rem; opacity:0.5;">Professional Coaching. Real Results. Strong Community.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
